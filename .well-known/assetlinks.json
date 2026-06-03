@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.chimco.yt_downloader",
+      "sha256_cert_fingerprints": [
+        "10:D0:33:D5:52:C9:D0:41:34:E3:73:A6:07:6A:97:7B:FE:9A:66:AF:CC:AF:EB:C0:7C:A0:3E:8C:46:6D:7B:58"
+      ]
+    }
+  }
+]
